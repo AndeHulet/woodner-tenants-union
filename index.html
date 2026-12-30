@@ -11,7 +11,7 @@
 html{scroll-behavior:smooth;scroll-snap-type:y proximity;scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--teal);color:var(--ink);font:18px/1.5 Figtree,system-ui,sans-serif}
-section{min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;gap:.8rem;padding:3.5rem 1.25rem 6rem}
+section{min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;gap:.8rem;padding:4.5rem 1.25rem 6rem}
 .dark{background:var(--teal);color:#fff}.light{background:var(--mint)}.warm{background:var(--sun)}.hot{background:var(--coral)}
 h1,h2{font-family:"Playfair Display",Georgia,serif;line-height:1.05;margin:0}
 h1{font-size:clamp(3rem,15vw,6.5rem);text-align:center}h2{font-size:clamp(2.2rem,10vw,3.5rem)}
@@ -31,6 +31,7 @@ progress{width:100%;height:14px;accent-color:var(--teal)}
 nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#043532;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));z-index:5}
 nav a,nav button{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;color:#fff;background:none;text-decoration:none;font-size:.85rem;font-weight:600}
 nav .now{background:var(--sun);color:var(--ink)}
+#lang{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:12px;z-index:12;padding:0 1rem;background:#fff;color:var(--ink);border:2px solid var(--teal);box-shadow:0 2px 10px #0004}
 #bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:5px;background:var(--coral);z-index:11}
 .anim section>*{opacity:0;transform:translateY(28px);transition:.6s}
 .anim section.seen>*{opacity:1;transform:none}
@@ -55,6 +56,21 @@ nav .now{background:var(--sun);color:var(--ink)}
 <details><summary data-es="Trato justo">Fair treatment</summary><p data-es="Conocer nuestros derechos y ejercerlos juntos.">Knowing our rights and using them together.</p></details>
 <details><summary data-es="Apoyo mutuo">Mutual support</summary><p data-es="Ningún vecino enfrenta un problema solo.">No neighbor faces a problem alone.</p></details>
 </section>
+<section id="rights" style="background:#000;color:#fff">
+<h2 style="text-transform:uppercase;font:800 clamp(2.6rem,13vw,4.5rem)/1 Figtree,system-ui,sans-serif" data-es="Inquilinos de DC">DC tenants</h2>
+<h2 style="color:#ff6ec7;text-transform:uppercase;font:800 clamp(2.6rem,13vw,4.5rem)/1 Figtree,system-ui,sans-serif" data-es="¡Conozcan sus derechos!">Know your rights!</h2>
+<details><summary data-es="Hogar seguro y en buen estado">Safe, maintained home</summary><p data-es="Su contrato incluye una garantía de habitabilidad. Puede pedir una inspección del Department of Buildings.">Your lease includes a warranty of habitability. You can request a Department of Buildings inspection.</p></details>
+<details><summary data-es="Moho">Mold</summary><p data-es="Tras su aviso por escrito, el propietario debe inspeccionar en 7 días y remediar en 30 días.">After your written notice, the landlord must inspect within 7 days and fix it within 30 days.</p></details>
+<details><summary data-es="Entrada a su apartamento">Entry to your unit</summary><p data-es="Salvo emergencias, deben avisarle con 48 horas, a menos que el contrato diga otra cosa o usted acepte.">Except in emergencies, expect reasonable notice: 48 hours unless your lease says otherwise or you agree.</p></details>
+<details><summary data-es="Aumentos de alquiler">Rent increases</summary><p data-es="Aviso escrito de al menos 60 días. Con control de alquiler: máximo una vez cada 12 meses. Tope de mayo 2026 a abril 2027: 4.1%, o 2.1% para inquilinos mayores o con discapacidad registrados.">At least 60 days’ written notice. Rent-controlled units: once in 12 months at most. Cap May 2026 to April 2027: 4.1%, or 2.1% for registered elderly or disabled tenants.</p></details>
+<details><summary data-es="Derecho a organizarse">Right to organize</summary><p data-es="El propietario no puede interferir con reuniones, volantes ni asociaciones de inquilinos.">The landlord may not interfere with tenant meetings, flyers or an association.</p></details>
+<details><summary data-es="Sin represalias">No retaliation</summary><p data-es="El propietario no puede castigarle por ejercer sus derechos.">The landlord may not punish you for using your rights.</p></details>
+<details><summary data-es="Desalojo">Eviction</summary><p data-es="Solo por razones legales específicas y con orden judicial. No se permite cambiar cerraduras ni cortar servicios.">Only for specific legal reasons and by court order. Lockouts and utility shutoffs are not allowed.</p></details>
+<details><summary data-es="Depósito">Security deposit</summary><p data-es="No más que el primer mes de alquiler. En 45 días tras mudarse, deben devolverlo o avisarle por escrito.">No more than the first month’s rent. Within 45 days after you move out, the landlord must return it or give written notice.</p></details>
+<details><summary data-es="Derecho de compra">Right to buy</summary><p data-es="En edificios de 5 o más unidades, los inquilinos generalmente pueden comprar si se vende. Hay excepciones.">In buildings with 5 or more units, tenants generally have a right to buy if the building is sold. There are exemptions.</p></details>
+<a class="btn" style="background:#ff6ec7;color:#000;padding:.8rem;text-align:center" href="https://ota.dc.gov/sites/default/files/2026-09/2026.09.25_TBR_Revision_Final[1].pdf" target="_blank" rel="noopener" data-es="Carta de derechos oficial (PDF en inglés)">Official Tenant Bill of Rights (PDF)</a>
+<p data-es="Resumen de la versión de septiembre de 2026. No es asesoría legal; hay excepciones.">Summary of the September 2026 version. Not legal advice; exceptions apply.</p>
+</section>
 <section class="dark" id="help">
 <h2 data-es="Ayuda gratuita en DC">Free help in DC</h2>
 <div class="card"><b>Office of the Tenant Advocate</b><p data-es="Sus derechos y disputas con el propietario.">Your rights and landlord disputes.</p><a class="btn" href="tel:+12027196560">📞 202-719-6560</a></div>
@@ -77,14 +93,15 @@ nav .now{background:var(--sun);color:var(--ink)}
 <p data-es="Información general, no asesoría legal. En una emergencia, llame al 911.">General information, not legal advice. In an emergency, call 911.</p>
 </section>
 </main>
-<nav><a href="#home" data-es="Inicio">Home</a><a href="#mission" data-es="Misión">Mission</a><a href="#help" data-es="Ayuda">Help</a><a href="#repairs" data-es="Reparar">Repairs</a><a href="#join" data-es="Unirse">Join</a><button id="lang">ES</button></nav>
+<nav><a href="#home" data-es="Inicio">Home</a><a href="#mission" data-es="Misión">Mission</a><a href="#rights" data-es="Derechos">Rights</a><a href="#help" data-es="Ayuda">Help</a><a href="#repairs" data-es="Reparar">Repairs</a><a href="#join" data-es="Unirse">Join</a></nav>
+<button id="lang">Español</button>
 <script>
 const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);let es=false;
 function count(){const n=all('#bldg .on').length;$('#count').textContent=es?`Toque una ventana. Luces encendidas: ${n} de 24`:`Tap a window. Lights on: ${n} of 24`}
 for(let i=0;i<24;i++){const w=document.createElement('button');w.setAttribute('aria-label','Window '+(i+1));w.setAttribute('aria-pressed','false');w.onclick=()=>{w.setAttribute('aria-pressed',w.classList.toggle('on'));count()};$('#bldg').append(w)}
 all('input').forEach(c=>c.onchange=()=>$('#prog').value=all('input:checked').length);
 function share(){$('#wa').href='https://wa.me/?text='+encodeURIComponent('Woodner Tenants Union '+(location.protocol.startsWith('http')?location.href.split('#')[0]:''))}
-$('#lang').onclick=()=>{es=!es;document.documentElement.lang=es?'es':'en';all('[data-es]').forEach(e=>{e.dataset.en??=e.textContent;e.textContent=es?e.dataset.es:e.dataset.en});$('#lang').textContent=es?'EN':'ES';count()};
+$('#lang').onclick=()=>{es=!es;document.documentElement.lang=es?'es':'en';all('[data-es]').forEach(e=>{e.dataset.en??=e.textContent;e.textContent=es?e.dataset.es:e.dataset.en});$('#lang').textContent=es?'English':'Español';count()};
 addEventListener('scroll',()=>$('#bar').style.width=100*scrollY/(document.documentElement.scrollHeight-innerHeight)+'%',{passive:true});
 if('IntersectionObserver'in window){document.body.classList.add('anim');const o=new IntersectionObserver(es_=>es_.forEach(x=>{if(!x.isIntersecting)return;x.target.classList.add('seen');all('nav a').forEach(a=>a.classList.toggle('now',a.hash==='#'+x.target.id))}),{rootMargin:'-45% 0px -45% 0px'});all('section').forEach(s=>o.observe(s))}
 count();share();
