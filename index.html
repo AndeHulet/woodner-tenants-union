@@ -5,11 +5,11 @@
 <title>Woodner Tenants Union</title>
 <meta name="claude:search" content="A bilingual English and Spanish website for the Woodner Tenants Union, with its mission, free DC tenant resources and steps for requesting repairs. Its hero is an evening apartment building with lit windows.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Playfair+Display:ital,wght@0,800;1,600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#fff8ee;--ink:#1d1b45;--sun:#ffc247;--coral:#ff6b4a;--night:#211e54;--card:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#12102e;--ink:#f6f1ff;--card:#201d49}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#12102e;--ink:#f6f1ff;--card:#201d49}
+:root{color-scheme:light;--bg:#f4fbf9;--ink:#10312f;--sun:#ffd166;--coral:#ff7a59;--night:#064e4a;--card:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#071d1c;--ink:#eafaf6;--card:#0f2e2c}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#071d1c;--ink:#eafaf6;--card:#0f2e2c}
 html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Figtree,system-ui,sans-serif}
 .w{max-width:64rem;margin:auto;padding:0 1.25rem}
@@ -21,29 +21,32 @@ header{background:var(--night);color:#fff;overflow:hidden}
 nav{display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center;padding-top:1rem}
 nav a{color:#fff}
 button{font:600 1rem Figtree,sans-serif;margin-left:auto;background:none;color:#fff;border:2px solid #fff;border-radius:99px;padding:.3rem 1rem;cursor:pointer}
+.brand{font:800 clamp(3rem,10vw,6.8rem)/1 "Playfair Display",Georgia,serif;text-align:center;letter-spacing:.01em;margin:0;padding:2.5rem 0 1rem;text-wrap:balance;border-bottom:3px double var(--sun)}
+.slogan{font:italic 600 clamp(1.8rem,4vw,2.8rem)/1.15 "Playfair Display",Georgia,serif;margin:0 0 1rem;color:var(--sun)}
 .hero{display:flex;flex-wrap:wrap;gap:2rem;align-items:flex-end;padding-top:3rem}
 .hero>div:first-child{flex:1 1 22rem;padding-bottom:3rem}
-.cta{display:inline-block;background:var(--sun);color:#1d1b45;font-weight:600;padding:.8rem 1.4rem;border-radius:99px;text-decoration:none}
-#bldg{flex:1 1 15rem;display:grid;grid-template-columns:repeat(7,1fr);gap:9px;background:#3b377e;padding:18px 18px 0;border-top:12px solid var(--coral);border-radius:6px 6px 0 0}
-#bldg i{aspect-ratio:3/4;background:#17153d;border-radius:12px 12px 2px 2px}
-#bldg i.on{background:var(--sun);box-shadow:0 0 12px #ffc24788}
+.cta{display:inline-block;background:var(--sun);color:#10312f;font-weight:600;padding:.8rem 1.4rem;border-radius:99px;text-decoration:none}
+#bldg{flex:1 1 15rem;display:grid;grid-template-columns:repeat(7,1fr);gap:9px;background:#0b6b63;padding:18px 18px 0;border-top:12px solid var(--coral);border-radius:6px 6px 0 0}
+#bldg i{aspect-ratio:3/4;background:#043532;border-radius:12px 12px 2px 2px}
+#bldg i.on{background:var(--sun);box-shadow:0 0 12px #ffd16688}
 section{padding-top:4rem}
 .big{font:800 clamp(1.5rem,3.5vw,2.2rem)/1.25 "Bricolage Grotesque",sans-serif;max-width:30ch}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}
 .card{background:var(--card);border-radius:4px 28px 4px 4px;padding:1.3rem;border-bottom:6px solid var(--coral)}
 .card a{color:inherit;font-weight:600}
-.band{background:var(--sun);color:#1d1b45;border-radius:28px;padding:2rem}
+.band{background:var(--sun);color:#10312f;border-radius:28px;padding:2rem}
 ol{padding-left:1.3rem;max-width:60ch}
 footer{margin-top:4rem;background:var(--night);color:#fff;padding:2rem 0}
-a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 </style>
 </head>
 <body>
 <header><div class="w">
 <nav><a href="#mission" data-es="Misión">Mission</a><a href="#resources" data-es="Recursos">Resources</a><a href="#repairs" data-es="Reparaciones">Repairs</a><button id="lang">Español</button></nav>
+<h1 class="brand">Woodner Tenants Union</h1>
 <div class="hero"><div>
-<h1 data-es="Nuestro hogar. Nuestra voz.">Our home. Our voice.</h1>
-<p data-es="Woodner Tenants Union: vecinos organizados por un edificio seguro, justo y digno.">Woodner Tenants Union: neighbors organizing for a safe, fair and dignified building.</p>
+<p class="slogan" data-es="Nuestro hogar. Nuestra voz.">Our home. Our voice.</p>
+<p data-es="Vecinos organizados por un edificio seguro, justo y digno.">Neighbors organizing for a safe, fair and dignified building.</p>
 <a class="cta" href="#join" data-es="Únase a sus vecinos">Join your neighbors</a>
 </div><div id="bldg" aria-hidden="true"></div></div>
 </div></header>
