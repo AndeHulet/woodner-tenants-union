@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Woodner Tenants Union</title>
+<meta name="claude:search" content="A bilingual English and Spanish website for the Woodner Tenants Union, with its mission, free DC tenant resources and steps for requesting repairs. Its hero is an evening apartment building with lit windows.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff8ee;--ink:#1d1b45;--sun:#ffc247;--coral:#ff6b4a;--night:#211e54;--card:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#12102e;--ink:#f6f1ff;--card:#201d49}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#12102e;--ink:#f6f1ff;--card:#201d49}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Figtree,system-ui,sans-serif}
+.w{max-width:64rem;margin:auto;padding:0 1.25rem}
+h1,h2{font-family:"Bricolage Grotesque",sans-serif;line-height:1.02;margin:0 0 1rem}
+h1{font-size:clamp(2.8rem,9vw,5.5rem)}
+h2{font-size:clamp(2rem,5vw,3rem)}
+h3{margin:0 0 .3rem}
+header{background:var(--night);color:#fff;overflow:hidden}
+nav{display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center;padding-top:1rem}
+nav a{color:#fff}
+button{font:600 1rem Figtree,sans-serif;margin-left:auto;background:none;color:#fff;border:2px solid #fff;border-radius:99px;padding:.3rem 1rem;cursor:pointer}
+.hero{display:flex;flex-wrap:wrap;gap:2rem;align-items:flex-end;padding-top:3rem}
+.hero>div:first-child{flex:1 1 22rem;padding-bottom:3rem}
+.cta{display:inline-block;background:var(--sun);color:#1d1b45;font-weight:600;padding:.8rem 1.4rem;border-radius:99px;text-decoration:none}
+#bldg{flex:1 1 15rem;display:grid;grid-template-columns:repeat(7,1fr);gap:9px;background:#3b377e;padding:18px 18px 0;border-top:12px solid var(--coral);border-radius:6px 6px 0 0}
+#bldg i{aspect-ratio:3/4;background:#17153d;border-radius:12px 12px 2px 2px}
+#bldg i.on{background:var(--sun);box-shadow:0 0 12px #ffc24788}
+section{padding-top:4rem}
+.big{font:800 clamp(1.5rem,3.5vw,2.2rem)/1.25 "Bricolage Grotesque",sans-serif;max-width:30ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}
+.card{background:var(--card);border-radius:4px 28px 4px 4px;padding:1.3rem;border-bottom:6px solid var(--coral)}
+.card a{color:inherit;font-weight:600}
+.band{background:var(--sun);color:#1d1b45;border-radius:28px;padding:2rem}
+ol{padding-left:1.3rem;max-width:60ch}
+footer{margin-top:4rem;background:var(--night);color:#fff;padding:2rem 0}
+a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+</style>
+</head>
+<body>
+<header><div class="w">
+<nav><a href="#mission" data-es="Misión">Mission</a><a href="#resources" data-es="Recursos">Resources</a><a href="#repairs" data-es="Reparaciones">Repairs</a><button id="lang">Español</button></nav>
+<div class="hero"><div>
+<h1 data-es="Nuestro hogar. Nuestra voz.">Our home. Our voice.</h1>
+<p data-es="Woodner Tenants Union: vecinos organizados por un edificio seguro, justo y digno.">Woodner Tenants Union: neighbors organizing for a safe, fair and dignified building.</p>
+<a class="cta" href="#join" data-es="Únase a sus vecinos">Join your neighbors</a>
+</div><div id="bldg" aria-hidden="true"></div></div>
+</div></header>
+<main class="w">
+<section id="mission"><h2 data-es="Nuestra misión">Our mission</h2>
+<p class="big" data-es="Unimos a los inquilinos del Woodner para defender viviendas seguras, alquileres justos y respeto, en todos los idiomas que hablamos.">We bring Woodner tenants together to win safe homes, fair rents and respect, in every language we speak.</p>
+<div class="grid">
+<div class="card"><h3 data-es="Hogares seguros">Safe homes</h3><span data-es="Reparaciones a tiempo y espacios comunes en buen estado.">Timely repairs and well-kept shared spaces.</span></div>
+<div class="card"><h3 data-es="Trato justo">Fair treatment</h3><span data-es="Conocer nuestros derechos y ejercerlos juntos.">Knowing our rights and using them together.</span></div>
+<div class="card"><h3 data-es="Apoyo mutuo">Mutual support</h3><span data-es="Ningún vecino enfrenta un problema solo.">No neighbor faces a problem alone.</span></div>
+</div></section>
+<section id="resources"><h2 data-es="Ayuda gratuita en DC">Free help in DC</h2>
+<div class="grid">
+<div class="card"><h3>Office of the Tenant Advocate</h3><p data-es="Consejos sobre sus derechos y disputas con el propietario.">Advice on your rights and landlord disputes.</p><a href="tel:+12027196560">202-719-6560</a><br><a href="https://ota.dc.gov" target="_blank">ota.dc.gov</a></div>
+<div class="card"><h3>Landlord Tenant Legal Assistance Network</h3><p data-es="Ayuda legal, incluso si enfrenta un desalojo.">Legal help, including if you face eviction.</p><a href="tel:+12027802575">202-780-2575</a></div>
+<div class="card"><h3>Legal Aid DC</h3><p data-es="Ayuda legal gratuita para quienes califican.">Free legal help for those who qualify.</p><a href="tel:+12026281161">202-628-1161</a><br><a href="https://www.legalaiddc.org" target="_blank">legalaiddc.org</a></div>
+<div class="card"><h3>Department of Buildings</h3><p data-es="Inspecciones por problemas de vivienda.">Inspections for housing condition problems.</p><a href="tel:+12026713500">202-671-3500</a><br><a href="https://dob.dc.gov" target="_blank">dob.dc.gov</a></div>
+</div></section>
+<section id="repairs"><div class="band"><h2 data-es="¿Algo está roto?">Something broken?</h2>
+<ol>
+<li data-es="Tome fotos y anote la fecha.">Take photos and note the date.</li>
+<li data-es="Avise a la administración por escrito y guarde una copia.">Tell management in writing and keep a copy.</li>
+<li data-es="Si no lo arreglan, pida una inspección al Department of Buildings.">If it isn’t fixed, ask the Department of Buildings for an inspection.</li>
+<li data-es="Avise al sindicato: quizá otros vecinos tengan el mismo problema.">Tell the union: neighbors may have the same problem.</li>
+</ol></div></section>
+<section id="join"><h2 data-es="Únase al sindicato">Join the union</h2>
+<p class="big" data-es="Hable con un miembro del sindicato y pida que le agreguen al grupo de WhatsApp.">Talk to a union member and ask to be added to the WhatsApp group.</p></section>
+</main>
+<footer><div class="w" data-es="Información general, no asesoría legal. En una emergencia, llame al 911.">General information, not legal advice. In an emergency, call 911.</div></footer>
+<script>
+for(let n=0;n<42;n++){const w=document.createElement('i');if((n*5+n%7*3)%8<4)w.className='on';document.getElementById('bldg').append(w)}
+let es=false;const b=document.getElementById('lang');
+b.onclick=()=>{es=!es;document.documentElement.lang=es?'es':'en';
+document.querySelectorAll('[data-es]').forEach(e=>{e.dataset.en??=e.textContent;e.textContent=es?e.dataset.es:e.dataset.en});b.textContent=es?'English':'Español'};
+</script>
+</body>
+</html>
